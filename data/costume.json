@@ -110,6 +110,10 @@
     {
       "id": "sports_wear",
       "name": "体操服"
+    },
+    {
+      "id": "tia_girl",
+      "name": "チア服"
     }
   ]
 }
