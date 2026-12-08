@@ -935,6 +935,10 @@
         {
           "id": "amau_ako",
           "name": "天雨アコ"
+        },
+        {
+          "id": "niyaniya",
+          "name": "ニヤニヤ教授"
         }
       ]
     },
@@ -1402,6 +1406,10 @@
         {
           "id": "shiratori",
           "name": "シラトリ"
+        },
+        {
+          "id": "ronova",
+          "name": "ロノヴァ"
         }
       ]
     },
@@ -2001,6 +2009,22 @@
         {
           "id": "leviathan",
           "name": "レヴィアタン"
+        },
+        {
+          "id": "greter",
+          "name": "グレーテル"
+        },
+        {
+          "id": "shifty",
+          "name": "シフティー"
+        },
+        {
+          "id": "henzeru",
+          "name": "ヘンゼル"
+        },
+        {
+          "id": "lilybith",
+          "name": "リリーバイス"
         }
       ]
     },
@@ -3075,6 +3099,22 @@
         {
           "id": "teresia",
           "name": "テレジア"
+        },
+        {
+          "id": "puristis",
+          "name": "プリースティス"
+        },
+        {
+          "id": "radian",
+          "name": "レイディアン"
+        },
+        {
+          "id": "crosia",
+          "name": "クロージャ"
+        },
+        {
+          "id": "surosu",
+          "name": "スロース"
         }
       ]
     },
@@ -3197,6 +3237,10 @@
         {
           "id": "master",
           "name": "管理人"
+        },
+        {
+          "id": "suu",
+          "name": "スー"
         }
       ]
     },
@@ -3366,6 +3410,10 @@
         {
           "id": "souka",
           "name": "蒼角"
+        },
+        {
+          "id": "remieru",
+          "name": "レミエール"
         }
       ]
     },
@@ -3712,13 +3760,26 @@
         {
           "id": "mococo",
           "name": "モココ"
+        },
+        {
+          "id": "natsuiro_matsuri",
+          "name": "夏色まつり"
+        },
+        {
+          "id": "kirara_vivi",
+          "name": "綺々羅々ヴィヴィ"
         }
       ]
     },
     {
       "id": "original",
       "name": "オリジナル作品",
-      "characters": []
+      "characters": [
+        {
+          "id": "natsume_anan",
+          "name": "夏目アンアン"
+        }
+      ]
     },
     {
       "id": "azul_lane",
@@ -3743,7 +3804,16 @@
     {
       "id": "project_sekai",
       "name": "プロセカ",
-      "characters": []
+      "characters": [
+        {
+          "id": "yoisaki_kanade",
+          "name": "宵崎奏"
+        },
+        {
+          "id": "hinomori_sizuku",
+          "name": "日野森雫"
+        }
+      ]
     },
     {
       "id": "astral_party",
@@ -3763,7 +3833,12 @@
     {
       "id": "touhou_project",
       "name": "東方Project",
-      "characters": []
+      "characters": [
+        {
+          "id": "patyuri",
+          "name": "パチュリー"
+        }
+      ]
     },
     {
       "id": "meicho",
@@ -3774,6 +3849,34 @@
           "name": "カンタレラ"
         }
       ]
+    },
+    {
+      "id": "manosaba",
+      "name": "まのさば",
+      "characters": [
+        {
+          "id": "hikami_meruru",
+          "name": "氷上メルル"
+        },
+        {
+          "id": "nikaido_hiro",
+          "name": "二階堂ヒロ"
+        },
+        {
+          "id": "sakuraba_ema",
+          "name": "桜羽エマ"
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "name": "ツール",
+      "characters": []
+    },
+    {
+      "id": "yugioh",
+      "name": "遊戯王",
+      "characters": []
     }
   ]
 }
